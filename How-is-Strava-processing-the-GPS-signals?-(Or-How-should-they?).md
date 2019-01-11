@@ -10,3 +10,7 @@ This is what Strava shows in their site:
 This is the "LPF filtered" (48-width window) signal:
 
 ![](https://github.com/JuanManuelHuerta/gpx_analytics/blob/master/images/filtered_48.png)
+
+And this is the Log-Power Spectral Density:
+
+![](https://github.com/JuanManuelHuerta/gpx_analytics/blob/master/images/LogPowerSpectralDensity.png)
