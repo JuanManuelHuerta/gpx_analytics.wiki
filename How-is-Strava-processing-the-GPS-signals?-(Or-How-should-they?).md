@@ -6,13 +6,8 @@ This is what Strava shows in their site:
 
 ![](https://github.com/JuanManuelHuerta/gpx_analytics/blob/master/images/StravaCurve.png)
 
+This is the result of the code analysis:
 
-This is the "LPF filtered" (48-width window) signal:
-
-![](https://github.com/JuanManuelHuerta/gpx_analytics/blob/master/images/filtered_48.png)
-
-And this is the Log-Power Spectral Density:
-
-![](https://github.com/JuanManuelHuerta/gpx_analytics/blob/master/images/LogPowerSpectralDensity.png)
+![](https://github.com/JuanManuelHuerta/gpx_analytics/blob/master/images/Run_Output.png)
 
 
