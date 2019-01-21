@@ -8,10 +8,10 @@ The plot above seems to show that there is a very strong noise component in the 
 
 Evidently, there's a difference between the measured instantaneous velocity and the strava curve. If the noise is independently distributed, additive and uncorrelated to the signal we might be able to reduce it with linear filtering. 
 
-The curves below
+The curves below show the 
 
 
 
-![](https://github.com/JuanManuelHuerta/gpx_analytics/blob/master/images/2a.png)
+![](https://github.com/JuanManuelHuerta/gpx_analytics/blob/master/images/2c.png)
 
 
