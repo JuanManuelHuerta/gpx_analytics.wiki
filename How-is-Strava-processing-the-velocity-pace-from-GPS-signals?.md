@@ -34,4 +34,10 @@ The velocity provided by Tom Tom and the LPF-filtered calculated version from th
 
 ![](https://github.com/JuanManuelHuerta/gpx_analytics/blob/master/images/1a.png)
 
+It's clear that the Tom Tom device is filtering the signal more aggressively than our LPF filter (Yellow curve is more sooth).
+
+How about the velocity curve from raw lat long measurements?
+
+![](https://github.com/JuanManuelHuerta/gpx_analytics/blob/master/images/1b.png)
+
 
