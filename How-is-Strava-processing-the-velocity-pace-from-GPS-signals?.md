@@ -17,10 +17,10 @@ Where can the discrepancy be originating? My suspicion is that there's a truncat
 
 > 
 >
->   <trkpt lat="41.1231290" lon="-73.8109620">
->    <ele>88.1</ele>
->    <time>2018-12-08T20:20:03Z</time>
->   </trkpt>
+>   \<trkpt lat="41.1231290" lon="-73.8109620"\>
+>    \<ele\>88.1\<\/ele\>
+>    \<time\>2018-12-08T20:20:03Z\<\/time\>
+>   \<\/trkpt\>
 > 
 >
 
