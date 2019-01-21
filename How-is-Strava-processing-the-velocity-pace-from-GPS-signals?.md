@@ -12,6 +12,6 @@ The curves below
 
 
 
-![](https://github.com/JuanManuelHuerta/gpx_analytics/blob/master/images/1b.png)
+![](https://github.com/JuanManuelHuerta/gpx_analytics/blob/master/images/2a.png)
 
 
