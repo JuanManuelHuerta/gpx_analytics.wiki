@@ -1,9 +1,8 @@
 
 
-Stuff.
+The code in this repo (gpx_analytics) is intended to provide a flexible tool that a user can leverage to carry out different analysis. At the command level different analysis strings will yield different analysis chains. 
 
-
-This is the GPS signal as strava provides it:
+Here are some examples of analysis done by the tool:
 
 ![](https://github.com/JuanManuelHuerta/gpx_analytics/blob/master/images/1a.png)
 
