@@ -49,8 +49,3 @@ We can see that in the raw velocity curve has an outlier point but aside from th
 It seems that the GPX data from the iPhone downloaded from Strava has a truncation problem that shows as additive noise. This problem does not seem to be present in the Tom Tom CSV data.
 
 
-How about the velocity curve from raw lat long measurements?
-
-![](https://github.com/JuanManuelHuerta/gpx_analytics/blob/master/images/1b.png)
-
-
