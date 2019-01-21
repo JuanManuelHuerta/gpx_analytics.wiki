@@ -5,14 +5,14 @@ Stuff.
 
 This is the GPS signal as strava provides it:
 
-![](https://github.com/JuanManuelHuerta/gpx_analytics/blob/master/images/no_filter.png)
+![](https://github.com/JuanManuelHuerta/gpx_analytics/blob/master/images/1a.png)
 
-This is what Strava shows in their site:
+![](https://github.com/JuanManuelHuerta/gpx_analytics/blob/master/images/1b.png)
 
-![](https://github.com/JuanManuelHuerta/gpx_analytics/blob/master/images/StravaCurve.png)
+![](https://github.com/JuanManuelHuerta/gpx_analytics/blob/master/images/1c.png)
 
-This is the result of the code analysis:
+![](https://github.com/JuanManuelHuerta/gpx_analytics/blob/master/images/2b.png)
 
-![](https://github.com/JuanManuelHuerta/gpx_analytics/blob/master/images/Run_Output.png)
+![](https://github.com/JuanManuelHuerta/gpx_analytics/blob/master/images/2c.png)
 
 
