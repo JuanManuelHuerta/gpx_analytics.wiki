@@ -16,12 +16,12 @@ The curves below show the low-pass filtered calculated pace curve, the low-pass 
 Where can the discrepancy be originating? My suspicion is that there's a truncation problem in the datetime object. Looking at one of the the gpx trkpt values:
 
 > 
-
-   <trkpt lat="41.1231290" lon="-73.8109620">
-    <ele>88.1</ele>
-    <time>2018-12-08T20:20:03Z</time>
-   </trkpt>
- 
+>
+>   <trkpt lat="41.1231290" lon="-73.8109620">
+>    <ele>88.1</ele>
+>    <time>2018-12-08T20:20:03Z</time>
+>   </trkpt>
+> 
 >
 
 We can see from that point that the time precision lacks millisecond resolution. I'd bet that's where the problem is coming from.
