@@ -36,6 +36,19 @@ The velocity provided by Tom Tom and the LPF-filtered calculated version from th
 
 It's clear that the Tom Tom device is filtering the signal more aggressively than our LPF filter (Yellow curve is more sooth).
 
+
+
+
+How about the velocity curve from raw lat long measurements?
+Repeating a similar set of plots as the signal above, we show now the Elevation points, Filtered pace curve, filtered velocity curve, log-power spectrum and the raw velocity curve:
+
+![](https://github.com/JuanManuelHuerta/gpx_analytics/blob/master/images/1c.png)
+
+We can see that in the raw velocity curve has an outlier point but aside from that it does not have the same level of noise as the iPhone data.
+
+It seems that the GPX data from the iPhone downloaded from Strava has a truncation problem that shows as additive noise. This problem does not seem to be present in the Tom Tom CSV data.
+
+
 How about the velocity curve from raw lat long measurements?
 
 ![](https://github.com/JuanManuelHuerta/gpx_analytics/blob/master/images/1b.png)
